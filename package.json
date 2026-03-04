@@ -1,0 +1,9 @@
+{
+  "name": "nadeem-nasir-abbasi-profile",
+  "version": "1.0.0",
+  "description": "Static web profile for Nadeem Nasir Abbasi generated from LinkedIn.",
+  "private": true,
+  "scripts": {
+    "start": "npx serve ."
+  }
+}
