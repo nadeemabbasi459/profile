@@ -137,9 +137,8 @@ body {
 }
 
 .stat-banner-inner {
-  display: grid;
-  grid-template-columns: minmax(0, 3fr) minmax(0, 2.3fr);
-  gap: 2rem;
+  display: flex;
+  justify-content: center;
   align-items: center;
 }
 
